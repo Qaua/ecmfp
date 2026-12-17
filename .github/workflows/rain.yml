@@ -1,0 +1,29 @@
+name: Update Olgii AI rain forecast
+
+on:
+  schedule:
+    - cron: "15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  predict:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install libraries
+        run: pip install "numpy>=2,<3" "scikit-learn==1.6.1" joblib
+      - name: Run AI prediction
+        run: python update_rain.py
+      - name: Commit results
+        run: |
+          git config user.name "Weather Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add olgii_rain.json olgii_history.csv
+          git commit -m "Update Olgii AI forecast" || exit 0
+          git push
