@@ -1,42 +1,10 @@
 {
   "city": "Өлгий",
-  "updated_at_utc": "2026-12-17 19:00",
+  "updated_at_utc": "2026-12-17 23:00",
   "timezone": "Ховд (UTC+8)",
   "model": "v2",
   "note": "AI модель. Дәлдігі кепілдендірілмейді. Ресми ескертуді тексеріңіз.",
   "hourly": [
-    {
-      "time": "2026-12-18T04:00",
-      "rain_percent": 0.1,
-      "will_rain": false,
-      "temp": -24.0,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-18T05:00",
-      "rain_percent": 0.1,
-      "will_rain": false,
-      "temp": -24.2,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-18T06:00",
-      "rain_percent": 0.1,
-      "will_rain": false,
-      "temp": -24.2,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-18T07:00",
-      "rain_percent": 0.1,
-      "will_rain": false,
-      "temp": -24.1,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
     {
       "time": "2026-12-18T08:00",
       "rain_percent": 0.1,
@@ -194,6 +162,38 @@
       "rain_percent": 0.1,
       "will_rain": false,
       "temp": -23.3,
+      "forecast_rain_mm": 0.0,
+      "disagree": false
+    },
+    {
+      "time": "2026-12-19T04:00",
+      "rain_percent": 0.1,
+      "will_rain": false,
+      "temp": -23.3,
+      "forecast_rain_mm": 0.0,
+      "disagree": false
+    },
+    {
+      "time": "2026-12-19T05:00",
+      "rain_percent": 0.1,
+      "will_rain": false,
+      "temp": -23.4,
+      "forecast_rain_mm": 0.0,
+      "disagree": false
+    },
+    {
+      "time": "2026-12-19T06:00",
+      "rain_percent": 0.1,
+      "will_rain": false,
+      "temp": -23.5,
+      "forecast_rain_mm": 0.0,
+      "disagree": false
+    },
+    {
+      "time": "2026-12-19T07:00",
+      "rain_percent": 0.1,
+      "will_rain": false,
+      "temp": -23.6,
       "forecast_rain_mm": 0.0,
       "disagree": false
     }
