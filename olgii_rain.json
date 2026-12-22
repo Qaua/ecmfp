@@ -1,20 +1,12 @@
 {
   "city": "Өлгий",
-  "updated_at_utc": "2026-12-21 19:00",
+  "updated_at_utc": "2026-12-22 01:00",
   "timezone": "Ховд (UTC+8)",
   "model": "v2",
   "note": "AI модель. Дәлдігі кепілдендірілмейді. Ресми ескертуді тексеріңіз.",
   "hourly": [
     {
-      "time": "2026-12-22T04:00",
-      "rain_percent": 0.2,
-      "will_rain": false,
-      "temp": -22.3,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-22T05:00",
+      "time": "2026-12-22T10:00",
       "rain_percent": 0.2,
       "will_rain": false,
       "temp": -23.0,
@@ -22,50 +14,10 @@
       "disagree": false
     },
     {
-      "time": "2026-12-22T06:00",
-      "rain_percent": 0.1,
-      "will_rain": false,
-      "temp": -23.5,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-22T07:00",
-      "rain_percent": 0.2,
-      "will_rain": false,
-      "temp": -23.2,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-22T08:00",
-      "rain_percent": 0.2,
-      "will_rain": false,
-      "temp": -23.5,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-22T09:00",
-      "rain_percent": 0.2,
-      "will_rain": false,
-      "temp": -23.7,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-22T10:00",
-      "rain_percent": 0.2,
-      "will_rain": false,
-      "temp": -23.8,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
       "time": "2026-12-22T11:00",
       "rain_percent": 0.2,
       "will_rain": false,
-      "temp": -22.0,
+      "temp": -21.5,
       "forecast_rain_mm": 0.0,
       "disagree": false
     },
@@ -73,7 +25,7 @@
       "time": "2026-12-22T12:00",
       "rain_percent": 0.1,
       "will_rain": false,
-      "temp": -19.8,
+      "temp": -19.2,
       "forecast_rain_mm": 0.0,
       "disagree": false
     },
@@ -81,20 +33,12 @@
       "time": "2026-12-22T13:00",
       "rain_percent": 0.2,
       "will_rain": false,
-      "temp": -17.3,
+      "temp": -16.7,
       "forecast_rain_mm": 0.0,
       "disagree": false
     },
     {
       "time": "2026-12-22T14:00",
-      "rain_percent": 0.2,
-      "will_rain": false,
-      "temp": -16.2,
-      "forecast_rain_mm": 0.0,
-      "disagree": false
-    },
-    {
-      "time": "2026-12-22T15:00",
       "rain_percent": 0.3,
       "will_rain": false,
       "temp": -14.9,
@@ -102,18 +46,26 @@
       "disagree": false
     },
     {
-      "time": "2026-12-22T16:00",
+      "time": "2026-12-22T15:00",
       "rain_percent": 0.3,
       "will_rain": false,
-      "temp": -15.4,
+      "temp": -13.9,
+      "forecast_rain_mm": 0.0,
+      "disagree": false
+    },
+    {
+      "time": "2026-12-22T16:00",
+      "rain_percent": 0.4,
+      "will_rain": false,
+      "temp": -14.4,
       "forecast_rain_mm": 0.0,
       "disagree": false
     },
     {
       "time": "2026-12-22T17:00",
-      "rain_percent": 0.3,
+      "rain_percent": 0.4,
       "will_rain": false,
-      "temp": -16.4,
+      "temp": -15.5,
       "forecast_rain_mm": 0.0,
       "disagree": false
     },
@@ -121,15 +73,15 @@
       "time": "2026-12-22T18:00",
       "rain_percent": 0.3,
       "will_rain": false,
-      "temp": -18.7,
+      "temp": -18.0,
       "forecast_rain_mm": 0.0,
       "disagree": false
     },
     {
       "time": "2026-12-22T19:00",
-      "rain_percent": 0.3,
+      "rain_percent": 0.4,
       "will_rain": false,
-      "temp": -20.0,
+      "temp": -19.0,
       "forecast_rain_mm": 0.0,
       "disagree": false
     },
@@ -143,7 +95,7 @@
     },
     {
       "time": "2026-12-22T21:00",
-      "rain_percent": 0.4,
+      "rain_percent": 0.5,
       "will_rain": false,
       "temp": -19.5,
       "forecast_rain_mm": 0.0,
@@ -151,51 +103,99 @@
     },
     {
       "time": "2026-12-22T22:00",
-      "rain_percent": 0.3,
+      "rain_percent": 0.4,
       "will_rain": false,
-      "temp": -20.8,
-      "forecast_rain_mm": 0.0,
+      "temp": -19.2,
+      "forecast_rain_mm": 0.1,
       "disagree": false
     },
     {
       "time": "2026-12-22T23:00",
-      "rain_percent": 0.3,
+      "rain_percent": 5.4,
       "will_rain": false,
-      "temp": -20.1,
-      "forecast_rain_mm": 0.0,
+      "temp": -19.1,
+      "forecast_rain_mm": 0.1,
       "disagree": false
     },
     {
       "time": "2026-12-23T00:00",
-      "rain_percent": 0.4,
+      "rain_percent": 6.5,
       "will_rain": false,
-      "temp": -20.3,
-      "forecast_rain_mm": 0.0,
+      "temp": -19.4,
+      "forecast_rain_mm": 0.1,
       "disagree": false
     },
     {
       "time": "2026-12-23T01:00",
-      "rain_percent": 0.4,
+      "rain_percent": 8.4,
       "will_rain": false,
-      "temp": -20.2,
-      "forecast_rain_mm": 0.0,
+      "temp": -19.3,
+      "forecast_rain_mm": 0.1,
       "disagree": false
     },
     {
       "time": "2026-12-23T02:00",
-      "rain_percent": 0.4,
+      "rain_percent": 10.7,
       "will_rain": false,
-      "temp": -20.7,
-      "forecast_rain_mm": 0.0,
+      "temp": -19.2,
+      "forecast_rain_mm": 0.1,
       "disagree": false
     },
     {
       "time": "2026-12-23T03:00",
-      "rain_percent": 0.5,
+      "rain_percent": 10.8,
       "will_rain": false,
-      "temp": -20.6,
-      "forecast_rain_mm": 0.0,
+      "temp": -18.8,
+      "forecast_rain_mm": 0.1,
       "disagree": false
+    },
+    {
+      "time": "2026-12-23T04:00",
+      "rain_percent": 11.3,
+      "will_rain": false,
+      "temp": -18.9,
+      "forecast_rain_mm": 0.2,
+      "disagree": true
+    },
+    {
+      "time": "2026-12-23T05:00",
+      "rain_percent": 36.8,
+      "will_rain": false,
+      "temp": -18.5,
+      "forecast_rain_mm": 0.3,
+      "disagree": true
+    },
+    {
+      "time": "2026-12-23T06:00",
+      "rain_percent": 50.5,
+      "will_rain": false,
+      "temp": -18.7,
+      "forecast_rain_mm": 0.3,
+      "disagree": true
+    },
+    {
+      "time": "2026-12-23T07:00",
+      "rain_percent": 46.4,
+      "will_rain": false,
+      "temp": -18.4,
+      "forecast_rain_mm": 0.3,
+      "disagree": true
+    },
+    {
+      "time": "2026-12-23T08:00",
+      "rain_percent": 46.5,
+      "will_rain": false,
+      "temp": -18.3,
+      "forecast_rain_mm": 0.2,
+      "disagree": true
+    },
+    {
+      "time": "2026-12-23T09:00",
+      "rain_percent": 35.8,
+      "will_rain": false,
+      "temp": -18.2,
+      "forecast_rain_mm": 0.2,
+      "disagree": true
     }
   ]
 }
